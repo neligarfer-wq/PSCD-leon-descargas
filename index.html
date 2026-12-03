@@ -6,6 +6,24 @@
   <title>El PSCD en León · Recursos para centros educativos</title>
   <meta name="description" content="Propuestas, materiales y recursos del Plan de Seguridad y Confianza Digital para los centros educativos de León.">
   <link rel="stylesheet" href="styles.css">
+<style>
+  .moodle-entry { color:var(--blue-dark); background:var(--blue-soft); border-radius:9px; padding:9px 13px !important; }
+  .moodle-hub { margin:36px auto; width: min(1240px, calc(100% - 32px)); padding:clamp(20px,4vw,48px); border:2px solid #aacbdc; border-top:8px solid var(--blue-dark); border-radius:26px; background:#e8f4fa; }
+  .moodle-hub .moodle-heading { max-width:none; padding:clamp(20px,4vw,36px); border-radius:18px; background:var(--blue-dark); color:white; margin-bottom:18px; }
+  .moodle-heading .eyebrow {color:#ffb28f;}
+  .moodle-heading > p:last-child {color:#d9edf6;}
+  .moodle-heading > p:nth-of-type(3) { border-left:4px solid #ffb28f; padding:12px 16px; background:#ffffff12; border-radius:0 10px 10px 0;}
+  .moodle-index {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:18px;}
+  .moodle-index a {display:flex;flex-direction:column;gap:4px;padding:13px;border:1px solid #aacbdc;border-radius:12px;background:white;color:var(--blue-dark);font-weight:800;font-size:.88rem;}
+  .moodle-index a b {color:#b83208;font-size:.78rem;}
+  .moodle-index a:hover {border-color:var(--blue);background:#f8fbfd;}
+  .moodle-content {background:white;border:1px solid #c8dfe9;border-radius:20px;padding:clamp(12px,2vw,24px);}
+  .moodle-content .moodle-block {border:0;border-top:1px solid var(--line);border-radius:0;padding:24px 8px;margin-top:12px;}
+  .moodle-content .section-title h3 {font-size:clamp(1.45rem,2.4vw,2rem);}
+  .moodle-back {display:inline-block;margin-top:18px;color:var(--blue-dark);font-weight:800;text-decoration:underline;}
+  @media(max-width:850px){.moodle-index{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media(max-width:560px){.moodle-hub{width:calc(100% - 20px);padding:14px;}.moodle-content .moodle-block{padding:18px 0;}.moodle-content .download{gap:16px;}}
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -17,7 +35,7 @@
     <nav id="nav">
       <a href="#propuestas">Propuestas</a>
       <a href="#materiales">Materiales</a>
-      <a href="#moodle">Paquete Moodle</a>
+      <a class="moodle-entry" href="#moodle">Aula Moodle PSCD</a>
       <a href="#recursos">Recursos</a>
     </nav>
   </header>
@@ -29,7 +47,7 @@
         <p class="eyebrow">Plan de Seguridad y Confianza Digital</p>
         <h1>El PSCD<br><span>en León</span></h1>
         <p class="lead">Ideas, materiales y orientaciones para trabajar la seguridad, la convivencia y el bienestar digital en los centros educativos.</p>
-        <div class="actions"><a class="primary" href="#propuestas">Ver propuestas</a><a class="secondary" href="#moodle">Ir al paquete Moodle</a></div>
+        <div class="actions"><a class="primary" href="#propuestas">Ver propuestas</a><a class="secondary" href="#moodle">Acceder al Aula Moodle</a></div>
         <div class="hero-contest"><span>Concurso de vídeos · 2026-2027</span><p>Temática: <strong>«Convivir con la Inteligencia Artificial: oportunidades, riesgos y buenas prácticas»</strong></p><a href="#concurso-videos">Ver plazos y convocatoria ↗</a></div>
       </div>
       <aside class="status-card">
@@ -110,13 +128,21 @@
     <section class="moodle-hub" id="moodle">
       <div class="cyber-marks moodle-marks" aria-hidden="true"><span>🔒</span><span>⚙</span><span>🛡</span></div>
       <div class="moodle-heading">
-        <p class="eyebrow">Recurso independiente</p>
+        <p class="eyebrow">Biblioteca de recursos · Aula Moodle</p>
         <h2>Paquete Aula Moodle PSCD</h2>
         <p>Un recurso elaborado por los <strong>Maestros Colaboradores TIC de Ávila</strong>, que han puesto generosamente a disposición de toda la comunidad educativa de Castilla y León.</p>
         <p><strong>Desde el Área de Programas Educativos de León queremos agradecerles su trabajo, dedicación y generosidad al compartir esta iniciativa.</strong> Su labor contribuye a impulsar la seguridad y la confianza digital en nuestros centros educativos.</p>
-        <p>El archivo de restauración, las instrucciones, las guías técnicas y los vídeos están reunidos en este apartado.</p>
+        <p>Todo lo necesario para instalar y utilizar el curso en el Moodle de tu centro, en un único espacio.</p>
       </div>
 
+      <nav class="moodle-index" aria-label="Contenido del Aula Moodle">
+        <a href="#aula"><b>01</b> Descargar paquete</a>
+        <a href="#empezar"><b>02</b> Instalación</a>
+        <a href="#guias"><b>03</b> Guías</a>
+        <a href="#videos"><b>04</b> Vídeos</a>
+        <a href="#ayuda"><b>05</b> Dudas frecuentes</a>
+      </nav>
+      <div class="moodle-content">
       <div class="download" id="aula">
         <div><p class="eyebrow">Archivo de restauración</p><h3>Aula Moodle PSCD</h3><p>Paquete completo para restaurar el curso en el Moodle del centro. La instalación debe realizarla una persona con permisos de administración.</p><div class="file-meta"><span>Formato .mbz</span><span>224 MB</span><span>Moodle 4.0</span></div></div>
         <a class="download-button" id="mbz-download" href="https://github.com/neligarfer-wq/PSCD-leon-descargas/releases/download/v1.0/AULA_MOODLE_PSCD_MMCCAvila_25_26.mbz" aria-describedby="download-note"><span>Descargar aula Moodle</span><small id="download-note">Descarga directa · archivo de 224 MB</small></a>
@@ -160,6 +186,8 @@
         <details><summary>¿Debo incluir a los usuarios matriculados?</summary><p>No, salvo que exista un motivo concreto. Desmarca esa opción para evitar incorporar al personal externo de la copia original.</p></details>
         <details><summary>¿Puedo crear varias aulas?</summary><p>Sí. El administrador puede realizar tantas copias como necesite el centro y organizarlas en una categoría propia de PSCD.</p></details>
       </div>
+      </div>
+      <a class="moodle-back" href="#inicio">Volver al inicio del PSCD ↑</a>
     </section>
 
     <section class="section official" id="recursos">
